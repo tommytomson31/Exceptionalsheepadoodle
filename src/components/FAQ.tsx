@@ -18,11 +18,11 @@ const faqs = [
   },
   {
     q: "What is included with each puppy?",
-    a: "Each puppy comes with a 2-year health guarantee, up-to-date vaccinations, deworming, microchip, vet health certificate, starter food supply, a blanket with their littermates' scent, and lifetime breeder support.",
+    a: "Each puppy comes fully vaccinated (up-to-date), dewormed, microchipped, with a health certificate, dog registration, and lifetime breeder support. All puppies are vet examined before going to their new homes.",
   },
   {
     q: "How does the application process work?",
-    a: "Simply fill out our application form and we'll review it within 48 hours. Once approved, you'll schedule a meet-and-greet, place a deposit to reserve your puppy, and pick them up at 8 weeks of age.",
+    a: "Simply fill out our application form and we'll review it within 48 hours. Once approved, place a deposit to reserve your puppy, and we'll arrange pickup or delivery.",
   },
   {
     q: "Do you offer shipping or delivery?",

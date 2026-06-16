@@ -160,15 +160,16 @@ export default function ContactForm() {
                       className="w-full px-4 py-3 rounded-xl border border-warm-gray focus:border-accent focus:ring-2 focus:ring-accent/20 outline-none transition-all text-sm bg-background"
                     >
                       <option value="">Select a puppy or general inquiry</option>
-                      <option value="jasper">Jasper - Cream & Apricot</option>
-                      <option value="lilo">Lilo - Black & White Parti</option>
-                      <option value="luna">Luna - Tri-color</option>
-                      <option value="mochi">Mochi - Chocolate & White</option>
-                      <option value="molly">Molly - Cream & White</option>
-                      <option value="rosie">Rosie - Black & White</option>
-                      <option value="scout">Scout - White & Black</option>
-                      <option value="simba">Simba - Golden & White</option>
-                      <option value="willow">Willow - Black & White</option>
+                      <option value="jasper">Jasper - Cream & Apricot ($1,200)</option>
+                      <option value="milo">Milo - Black & White Parti ($850)</option>
+                      <option value="luna">Luna - Tri-color ($1,350)</option>
+                      <option value="max">Max - Black & White ($950)</option>
+                      <option value="mochi">Mochi - Chocolate & White ($1,400)</option>
+                      <option value="molly">Molly - Cream & White ($1,300)</option>
+                      <option value="rosie">Rosie - Black & White ($1,150)</option>
+                      <option value="scout">Scout - White & Black ($950)</option>
+                      <option value="simba">Simba - Golden & White ($1,200)</option>
+                      <option value="willow">Willow - Black & White ($1,200)</option>
                       <option value="waitlist">Join Waitlist (Future Litter)</option>
                       <option value="general">General Question</option>
                     </select>

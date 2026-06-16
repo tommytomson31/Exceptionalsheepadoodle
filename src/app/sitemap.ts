@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 import { puppies } from "@/lib/puppies";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = "https://doodlehaven.com";
+  const baseUrl = "https://exceptionalsheepadoodles.com";
 
   const puppyUrls = puppies.map((puppy) => ({
     url: `${baseUrl}/puppies#${puppy.slug}`,

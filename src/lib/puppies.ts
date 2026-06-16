@@ -6,11 +6,21 @@ export interface Puppy {
   status: "Available" | "Reserved" | "Adopted";
   price: number;
   weight: string;
-  birthDate: string;
+  age: string;
   description: string;
   photos: string[];
   traits: string[];
+  health: string[];
 }
+
+const healthInfo = [
+  "Vaccinated (up-to-date)",
+  "Dewormed",
+  "Microchipped",
+  "Health certificate available",
+  "Dog registration included",
+  "Vet examined",
+];
 
 export const puppies: Puppy[] = [
   {
@@ -19,10 +29,10 @@ export const puppies: Puppy[] = [
     gender: "Male",
     color: "Cream & Apricot",
     status: "Available",
-    price: 3500,
+    price: 1200,
     weight: "8 lbs (expected 45-55 lbs)",
-    birthDate: "2026-04-15",
-    description: "Jasper is a gentle soul with the softest cream and apricot coat. He loves belly rubs and will follow you everywhere. His calm temperament makes him perfect for families with children.",
+    age: "11 weeks",
+    description: "Jasper is a gentle soul with the softest cream and apricot coat. He loves belly rubs and will follow you everywhere. His calm temperament makes him perfect for families with children. Jasper is 11 weeks old, fully vaccinated with all shots up-to-date, dewormed, microchipped, and comes with a health certificate and dog registration. He's been vet examined and is in excellent health, ready to join his forever family.",
     photos: [
       "/puppies/Jasper/photo_6154658680742285056_y.jpg",
       "/puppies/Jasper/photo_6154658680742285057_y.jpg",
@@ -34,17 +44,18 @@ export const puppies: Puppy[] = [
       "/puppies/Jasper/photo_6154658680742285063_y.jpg",
     ],
     traits: ["Gentle", "Affectionate", "Family-friendly", "Calm"],
+    health: healthInfo,
   },
   {
-    name: "Lilo",
-    slug: "lilo",
-    gender: "Female",
+    name: "Milo",
+    slug: "milo",
+    gender: "Male",
     color: "Black & White Parti",
     status: "Available",
-    price: 3500,
+    price: 850,
     weight: "7 lbs (expected 40-50 lbs)",
-    birthDate: "2026-04-15",
-    description: "Lilo is a playful and curious girl with striking black and white markings. She has an adventurous spirit and loves exploring new environments. Great with other pets.",
+    age: "11 weeks",
+    description: "Milo is a playful and curious boy with striking black and white markings. He has an adventurous spirit and loves exploring new environments. Great with other pets. Milo is 11 weeks old, fully vaccinated with all shots up-to-date, dewormed, microchipped, and comes with a health certificate and dog registration. He's been vet examined and is ready for his new home.",
     photos: [
       "/puppies/Lilo/photo_6154658680742285036_y.jpg",
       "/puppies/Lilo/photo_6154658680742285037_y.jpg",
@@ -53,6 +64,7 @@ export const puppies: Puppy[] = [
       "/puppies/Lilo/photo_6154658680742285040_y.jpg",
     ],
     traits: ["Playful", "Curious", "Social", "Adventurous"],
+    health: healthInfo,
   },
   {
     name: "Luna",
@@ -60,10 +72,10 @@ export const puppies: Puppy[] = [
     gender: "Female",
     color: "Tri-color (Black, White & Copper)",
     status: "Available",
-    price: 3800,
+    price: 1350,
     weight: "8 lbs (expected 45-55 lbs)",
-    birthDate: "2026-04-15",
-    description: "Luna is a stunning tri-color beauty with a warm, loving personality. Her unique copper and black markings make her a real head-turner. She's intelligent and picks up commands quickly.",
+    age: "11 weeks",
+    description: "Luna is a stunning tri-color beauty with a warm, loving personality. Her unique copper and black markings make her a real head-turner. She's intelligent and picks up commands quickly. Luna is 11 weeks old, fully vaccinated with all shots up-to-date, dewormed, microchipped, and comes with a health certificate and dog registration. She's been thoroughly vet examined and is in perfect health.",
     photos: [
       "/puppies/Luna/photo_6154658680742285041_y.jpg",
       "/puppies/Luna/photo_6154658680742285042_y.jpg",
@@ -75,17 +87,18 @@ export const puppies: Puppy[] = [
       "/puppies/Luna/photo_6154658680742285048_y.jpg",
     ],
     traits: ["Intelligent", "Loving", "Quick learner", "Gentle"],
+    health: healthInfo,
   },
   {
     name: "Max",
     slug: "max",
     gender: "Male",
     color: "Black & White",
-    status: "Reserved",
-    price: 3500,
+    status: "Available",
+    price: 950,
     weight: "9 lbs (expected 50-60 lbs)",
-    birthDate: "2026-04-15",
-    description: "Max is a confident and outgoing boy with classic black and white Sheepadoodle coloring. He's the biggest pup in the litter and has a bold, fun-loving personality.",
+    age: "11 weeks",
+    description: "Max is a confident and outgoing boy with classic black and white Sheepadoodle coloring. He's the biggest pup in the litter and has a bold, fun-loving personality. Max is 11 weeks old, fully vaccinated with all shots up-to-date, dewormed, microchipped, and comes with a health certificate and dog registration. He's been vet examined and is in outstanding health.",
     photos: [
       "/puppies/Max/photo_6154658680742285064_y.jpg",
       "/puppies/Max/photo_6154658680742285065_y.jpg",
@@ -95,6 +108,7 @@ export const puppies: Puppy[] = [
       "/puppies/Max/photo_6154658680742285071_y.jpg",
     ],
     traits: ["Confident", "Outgoing", "Bold", "Fun-loving"],
+    health: healthInfo,
   },
   {
     name: "Mochi",
@@ -102,10 +116,10 @@ export const puppies: Puppy[] = [
     gender: "Male",
     color: "Chocolate & White",
     status: "Available",
-    price: 3800,
+    price: 1400,
     weight: "7 lbs (expected 40-50 lbs)",
-    birthDate: "2026-04-15",
-    description: "Mochi is as sweet as his name suggests! With his rich chocolate and white coat, he's absolutely irresistible. He's the cuddliest pup who loves napping on laps.",
+    age: "11 weeks",
+    description: "Mochi is as sweet as his name suggests! With his rich chocolate and white coat, he's absolutely irresistible. He's the cuddliest pup who loves napping on laps. Mochi is 11 weeks old, fully vaccinated with all shots up-to-date, dewormed, microchipped, and comes with a health certificate and dog registration. He's been vet examined and is in excellent health.",
     photos: [
       "/puppies/Mochi/photo_6154658680742285049_y.jpg",
       "/puppies/Mochi/photo_6154658680742285050_y.jpg",
@@ -116,6 +130,7 @@ export const puppies: Puppy[] = [
       "/puppies/Mochi/photo_6154658680742285055_y.jpg",
     ],
     traits: ["Cuddly", "Sweet", "Calm", "Lap dog"],
+    health: healthInfo,
   },
   {
     name: "Molly",
@@ -123,10 +138,10 @@ export const puppies: Puppy[] = [
     gender: "Female",
     color: "Cream & White",
     status: "Available",
-    price: 3500,
+    price: 1300,
     weight: "6 lbs (expected 35-45 lbs)",
-    birthDate: "2026-04-15",
-    description: "Molly is the smallest in her litter but has the biggest heart. Her soft cream coat is pure luxury. She's gentle, patient, and wonderful with children of all ages.",
+    age: "11 weeks",
+    description: "Molly is the smallest in her litter but has the biggest heart. Her soft cream coat is pure luxury. She's gentle, patient, and wonderful with children of all ages. Molly is 11 weeks old, fully vaccinated with all shots up-to-date, dewormed, microchipped, and comes with a health certificate and dog registration. She's been vet examined and is in perfect health.",
     photos: [
       "/puppies/Molly/photo_6154658680742285022_y.jpg",
       "/puppies/Molly/photo_6154658680742285023_y.jpg",
@@ -135,6 +150,7 @@ export const puppies: Puppy[] = [
       "/puppies/Molly/photo_6154658680742285026_y.jpg",
     ],
     traits: ["Gentle", "Patient", "Sweet", "Kid-friendly"],
+    health: healthInfo,
   },
   {
     name: "Rosie",
@@ -142,10 +158,10 @@ export const puppies: Puppy[] = [
     gender: "Female",
     color: "Black & White",
     status: "Available",
-    price: 3500,
+    price: 1150,
     weight: "7 lbs (expected 40-50 lbs)",
-    birthDate: "2026-04-15",
-    description: "Rosie is an absolute charmer with her bold black and white markings. She's energetic but knows when it's time to settle down. Perfect for active families who love outdoor adventures.",
+    age: "11 weeks",
+    description: "Rosie is an absolute charmer with her bold black and white markings. She's energetic but knows when it's time to settle down. Perfect for active families who love outdoor adventures. Rosie is 11 weeks old, fully vaccinated with all shots up-to-date, dewormed, microchipped, and comes with a health certificate and dog registration. She's been vet examined and is in great health.",
     photos: [
       "/puppies/Rosie/photo_6154658680742285072_y.jpg",
       "/puppies/Rosie/photo_6154658680742285073_y.jpg",
@@ -153,6 +169,7 @@ export const puppies: Puppy[] = [
       "/puppies/Rosie/photo_6154658680742285075_y.jpg",
     ],
     traits: ["Energetic", "Charming", "Adaptable", "Active"],
+    health: healthInfo,
   },
   {
     name: "Scout",
@@ -160,10 +177,10 @@ export const puppies: Puppy[] = [
     gender: "Male",
     color: "White & Black",
     status: "Available",
-    price: 3500,
+    price: 950,
     weight: "8 lbs (expected 45-55 lbs)",
-    birthDate: "2026-04-15",
-    description: "Scout is a fluffy white cloud with adorable black patches. He's the explorer of the litter, always the first to investigate something new. Smart and eager to please.",
+    age: "11 weeks",
+    description: "Scout is a fluffy white cloud with adorable black patches. He's the explorer of the litter, always the first to investigate something new. Smart and eager to please. Scout is 11 weeks old, fully vaccinated with all shots up-to-date, dewormed, microchipped, and comes with a health certificate and dog registration. He's been vet examined and is in excellent health.",
     photos: [
       "/puppies/Scout/photo_6154658680742285081_y.jpg",
       "/puppies/Scout/photo_6154658680742285082_y.jpg",
@@ -174,6 +191,7 @@ export const puppies: Puppy[] = [
       "/puppies/Scout/photo_6154658680742285087_y.jpg",
     ],
     traits: ["Curious", "Smart", "Eager to please", "Fluffy"],
+    health: healthInfo,
   },
   {
     name: "Simba",
@@ -181,10 +199,10 @@ export const puppies: Puppy[] = [
     gender: "Male",
     color: "Golden & White",
     status: "Available",
-    price: 3800,
+    price: 1200,
     weight: "8 lbs (expected 45-55 lbs)",
-    birthDate: "2026-04-15",
-    description: "Simba lives up to his name with a majestic golden coat and a regal personality. He's loyal, protective, and bonds deeply with his family. A true companion dog.",
+    age: "11 weeks",
+    description: "Simba lives up to his name with a majestic golden coat and a regal personality. He's loyal, protective, and bonds deeply with his family. A true companion dog. Simba is 11 weeks old, fully vaccinated with all shots up-to-date, dewormed, microchipped, and comes with a health certificate and dog registration. He's been vet examined and is in outstanding health.",
     photos: [
       "/puppies/Simba/photo_6154658680742285027_y.jpg",
       "/puppies/Simba/photo_6154658680742285028_y.jpg",
@@ -197,6 +215,7 @@ export const puppies: Puppy[] = [
       "/puppies/Simba/photo_6154658680742285035_y.jpg",
     ],
     traits: ["Loyal", "Protective", "Regal", "Bonding"],
+    health: healthInfo,
   },
   {
     name: "Willow",
@@ -204,10 +223,10 @@ export const puppies: Puppy[] = [
     gender: "Female",
     color: "Black & White",
     status: "Available",
-    price: 3500,
+    price: 1200,
     weight: "7 lbs (expected 40-50 lbs)",
-    birthDate: "2026-04-15",
-    description: "Willow is a graceful girl with beautiful black and white coloring. She has the sweetest disposition and loves to be held. Her gentle nature makes her an excellent therapy dog candidate.",
+    age: "11 weeks",
+    description: "Willow is a graceful girl with beautiful black and white coloring. She has the sweetest disposition and loves to be held. Her gentle nature makes her an excellent therapy dog candidate. Willow is 11 weeks old, fully vaccinated with all shots up-to-date, dewormed, microchipped, and comes with a health certificate and dog registration. She's been vet examined and is in perfect health.",
     photos: [
       "/puppies/Willow/photo_6154658680742285076_y.jpg",
       "/puppies/Willow/photo_6154658680742285077_y.jpg",
@@ -216,5 +235,6 @@ export const puppies: Puppy[] = [
       "/puppies/Willow/photo_6154658680742285080_y.jpg",
     ],
     traits: ["Graceful", "Sweet", "Gentle", "Calm"],
+    health: healthInfo,
   },
 ];

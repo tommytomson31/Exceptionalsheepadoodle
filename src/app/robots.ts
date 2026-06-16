@@ -8,6 +8,6 @@ export default function robots(): MetadataRoute.Robots {
         allow: "/",
       },
     ],
-    sitemap: "https://doodlehaven.com/sitemap.xml",
+    sitemap: "https://exceptionalsheepadoodles.com/sitemap.xml",
   };
 }

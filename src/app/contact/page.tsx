@@ -6,11 +6,11 @@ export const metadata: Metadata = {
   description:
     "Ready to bring home a Sheepadoodle puppy? Fill out our application form or contact us with questions. We respond within 48 hours.",
   openGraph: {
-    title: "Contact DoodleHaven | Apply for a Puppy",
+    title: "Contact Exceptional Sheepadoodles | Apply for a Puppy",
     description: "Fill out our application to reserve your Sheepadoodle puppy. We respond within 48 hours.",
   },
   alternates: {
-    canonical: "https://doodlehaven.com/contact",
+    canonical: "https://exceptionalsheepadoodles.com/contact",
   },
 };
 

@@ -52,6 +52,37 @@ export default function FeaturedPuppies() {
                     {puppy.status}
                   </span>
                 </div>
+                {puppy.photos.length > 1 && (
+                  <div className="absolute bottom-3 left-3 bg-black/50 text-white text-xs px-2 py-1 rounded-full backdrop-blur-sm">
+                    {puppy.photos.length} photos
+                  </div>
+                )}
+              </div>
+              {/* Thumbnail preview */}
+              <div className="flex gap-1 px-2 pt-2">
+                {puppy.photos.slice(0, 3).map((photo, j) => (
+                  <div key={j} className="relative flex-1 aspect-square rounded-md overflow-hidden">
+                    <Image
+                      src={photo}
+                      alt={`${puppy.name} photo ${j + 1}`}
+                      fill
+                      sizes="60px"
+                      className="object-cover"
+                    />
+                  </div>
+                ))}
+                {puppy.photos.length > 3 && (
+                  <div className="relative flex-1 aspect-square rounded-md overflow-hidden">
+                    <Image
+                      src={puppy.photos[3]}
+                      alt={`${puppy.name} photo 4`}
+                      fill
+                      sizes="60px"
+                      className="object-cover opacity-40"
+                    />
+                    <span className="absolute inset-0 flex items-center justify-center text-accent-dark text-xs font-bold">+{puppy.photos.length - 3}</span>
+                  </div>
+                )}
               </div>
               <div className="p-5">
                 <div className="flex items-center justify-between mb-2">

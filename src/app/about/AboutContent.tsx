@@ -13,7 +13,7 @@ export default function AboutContent() {
       <section className="pt-32 pb-20 hero-gradient">
         <div className="max-w-7xl mx-auto px-6 text-center">
           <h1 className="fade-up text-5xl md:text-6xl font-bold tracking-tight mb-4">
-            About <span className="text-gradient">DoodleHaven</span>
+            About <span className="text-gradient">Exceptional Sheepadoodles</span>
           </h1>
           <p className="fade-up text-foreground/60 max-w-2xl mx-auto text-lg">
             We&apos;re a family of dog lovers dedicated to producing the highest quality Sheepadoodle puppies.
@@ -53,10 +53,10 @@ export default function AboutContent() {
                 Where Love Meets <span className="text-gradient">Expertise</span>
               </h2>
               <p className="text-foreground/70 mb-4 leading-relaxed">
-                DoodleHaven began with a simple belief: every family deserves a healthy, well-tempered companion. As lifelong dog lovers and experienced breeders, we specialize exclusively in Sheepadoodles because we believe they&apos;re the perfect family dog.
+                Exceptional Sheepadoodles began with a simple belief: every family deserves a healthy, well-tempered companion. As lifelong dog lovers and experienced breeders, we specialize exclusively in Sheepadoodles because we believe they&apos;re the perfect family dog.
               </p>
               <p className="text-foreground/70 mb-4 leading-relaxed">
-                Every puppy born at DoodleHaven is raised in our home, not a kennel. They sleep in our living room, play with our children, and are exposed to everyday household activities from day one. This early socialization is what sets our puppies apart.
+                Every puppy born at Exceptional Sheepadoodles is raised in our home, not a kennel. They sleep in our living room, play with our children, and are exposed to everyday household activities from day one. This early socialization is what sets our puppies apart.
               </p>
               <p className="text-foreground/70 leading-relaxed">
                 We conduct comprehensive health testing on all parent dogs, including OFA hip and elbow evaluations, cardiac exams, eye certifications, and genetic screening for over 200+ conditions. Your puppy&apos;s health is our top priority.
@@ -110,7 +110,7 @@ export default function AboutContent() {
       <section className="py-24 bg-white">
         <div className="max-w-7xl mx-auto px-6">
           <h2 className="fade-up text-4xl font-bold tracking-tight mb-12 text-center">
-            Life at <span className="text-gradient">DoodleHaven</span>
+            Life at <span className="text-gradient">Exceptional Sheepadoodles</span>
           </h2>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
             {[
@@ -120,7 +120,7 @@ export default function AboutContent() {
               "/puppies/Mochi/photo_6154658680742285051_y.jpg",
             ].map((src, i) => (
               <div key={i} className="scale-in aspect-square rounded-2xl overflow-hidden relative" style={{ transitionDelay: `${i * 100}ms` }}>
-                <Image src={src} alt="Life at DoodleHaven" fill sizes="(max-width: 768px) 45vw, 22vw" className="object-cover hover:scale-105 transition-transform duration-700" />
+                <Image src={src} alt="Life at Exceptional Sheepadoodles" fill sizes="(max-width: 768px) 45vw, 22vw" className="object-cover hover:scale-105 transition-transform duration-700" />
               </div>
             ))}
           </div>

@@ -15,13 +15,13 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://doodlehaven.com"),
+  metadataBase: new URL("https://exceptionalsheepadoodles.com"),
   title: {
-    default: "DoodleHaven | Premium Sheepadoodle Puppies for Sale",
-    template: "%s | DoodleHaven",
+    default: "Exceptional Sheepadoodles | Premium Sheepadoodle Puppies for Sale",
+    template: "%s | Exceptional Sheepadoodles",
   },
   description:
-    "Find your perfect Sheepadoodle puppy at DoodleHaven. Health-tested, family-raised, hypoallergenic puppies with lifetime breeder support. View available puppies today.",
+    "Find your perfect Sheepadoodle puppy at Exceptional Sheepadoodles. Health-tested, family-raised, hypoallergenic puppies with lifetime breeder support. View available puppies today.",
   keywords: [
     "Sheepadoodle puppies for sale",
     "Sheepadoodle breeder",
@@ -37,8 +37,8 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
-    siteName: "DoodleHaven",
-    title: "DoodleHaven | Premium Sheepadoodle Puppies for Sale",
+    siteName: "Exceptional Sheepadoodles",
+    title: "Exceptional Sheepadoodles | Premium Sheepadoodle Puppies for Sale",
     description:
       "Health-tested, family-raised Sheepadoodle puppies. Hypoallergenic, gentle, and perfect for families. View available puppies and apply today.",
     images: [
@@ -46,13 +46,13 @@ export const metadata: Metadata = {
         url: "/puppies/Scout/photo_6154658680742285081_y.jpg",
         width: 1200,
         height: 630,
-        alt: "Adorable Sheepadoodle puppy from DoodleHaven",
+        alt: "Adorable Sheepadoodle puppy from Exceptional Sheepadoodles",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "DoodleHaven | Premium Sheepadoodle Puppies",
+    title: "Exceptional Sheepadoodles | Premium Sheepadoodle Puppies",
     description: "Find your perfect Sheepadoodle puppy. Health-tested, family-raised, hypoallergenic.",
   },
   robots: {
@@ -67,7 +67,7 @@ export const metadata: Metadata = {
     },
   },
   alternates: {
-    canonical: "https://doodlehaven.com",
+    canonical: "https://exceptionalsheepadoodles.com",
   },
 };
 
@@ -89,14 +89,14 @@ export default function RootLayout({
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "LocalBusiness",
-              name: "DoodleHaven",
+              name: "Exceptional Sheepadoodles",
               description:
                 "Premium Sheepadoodle breeder specializing in health-tested, family-raised puppies.",
-              url: "https://doodlehaven.com",
+              url: "https://exceptionalsheepadoodles.com",
               email: "exceptionalsheepadoodle@gmail.com",
               telephone: "+16504464975",
-              priceRange: "$3,500 - $3,800",
-              image: "https://doodlehaven.com/puppies/Scout/photo_6154658680742285081_y.jpg",
+              priceRange: "$850 - $1,400",
+              image: "https://exceptionalsheepadoodles.com/puppies/Scout/photo_6154658680742285081_y.jpg",
               sameAs: [],
               openingHours: "Mo-Sa 09:00-18:00",
               aggregateRating: {
@@ -152,7 +152,7 @@ export default function RootLayout({
                   name: "How much does a Sheepadoodle puppy cost?",
                   acceptedAnswer: {
                     "@type": "Answer",
-                    text: "Our Sheepadoodle puppies range from $3,500 to $3,800 depending on color and markings. This includes health guarantee, vaccinations, microchip, and lifetime support.",
+                    text: "Our Sheepadoodle puppies range from $850 to $1,400 depending on color and markings. Each puppy comes fully vaccinated, dewormed, microchipped, with a health certificate and dog registration.",
                   },
                 },
               ],

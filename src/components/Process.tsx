@@ -10,16 +10,11 @@ const steps = [
   },
   {
     step: "02",
-    title: "Meet & Greet",
-    description: "Schedule a video call or in-person visit to meet your potential new family member.",
-  },
-  {
-    step: "03",
     title: "Reserve Your Puppy",
     description: "Place a deposit to reserve your chosen puppy. We'll keep you updated with weekly photos and videos.",
   },
   {
-    step: "04",
+    step: "03",
     title: "Welcome Home",
     description: "Pick up your puppy at 8 weeks with their health records, starter kit, and lifetime support from us.",
   },
@@ -43,7 +38,7 @@ export default function Process() {
           </p>
         </div>
 
-        <div className="grid md:grid-cols-4 gap-8 relative">
+        <div className="grid md:grid-cols-3 gap-8 relative">
           {/* Connecting line */}
           <div className="hidden md:block absolute top-14 left-[12.5%] right-[12.5%] h-0.5 bg-warm-gray" />
 

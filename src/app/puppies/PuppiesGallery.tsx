@@ -100,16 +100,29 @@ function PuppyModal({ puppy, onClose }: { puppy: Puppy; onClose: () => void }) {
                 <p className="font-semibold text-sm">{puppy.weight}</p>
               </div>
               <div className="bg-cream rounded-xl p-3">
-                <p className="text-xs text-foreground/50 mb-0.5">Born</p>
-                <p className="font-semibold text-sm">{new Date(puppy.birthDate).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" })}</p>
+                <p className="text-xs text-foreground/50 mb-0.5">Age</p>
+                <p className="font-semibold text-sm">{puppy.age}</p>
               </div>
             </div>
 
-            <p className="text-foreground/70 text-sm leading-relaxed mb-6">{puppy.description}</p>
+            <p className="text-foreground/70 text-sm leading-relaxed mb-4">{puppy.description}</p>
+
+            {/* Health & Vaccines */}
+            <div className="mb-4">
+              <p className="text-xs font-semibold text-foreground/70 uppercase tracking-wider mb-2">Health & Documentation</p>
+              <div className="flex flex-wrap gap-1.5">
+                {puppy.health.map((item) => (
+                  <span key={item} className="inline-flex items-center gap-1 text-xs px-2.5 py-1.5 rounded-full bg-sage-light text-sage font-medium">
+                    <svg className="w-3 h-3" fill="currentColor" viewBox="0 0 20 20"><path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" /></svg>
+                    {item}
+                  </span>
+                ))}
+              </div>
+            </div>
 
             <div className="flex flex-wrap gap-2 mb-8">
               {puppy.traits.map((trait) => (
-                <span key={trait} className="text-xs px-3 py-1.5 rounded-full bg-sage-light text-sage font-medium">
+                <span key={trait} className="text-xs px-3 py-1.5 rounded-full bg-cream text-accent-dark font-medium">
                   {trait}
                 </span>
               ))}
@@ -206,7 +219,7 @@ export default function PuppiesGallery() {
                 onClick={() => setSelectedPuppy(puppy)}
                 className="puppy-item puppy-card text-left rounded-2xl overflow-hidden bg-background border border-warm-gray/50 group"
               >
-                <div className="relative aspect-[4/5] overflow-hidden">
+                <div className="relative aspect-square overflow-hidden">
                   <Image
                     src={puppy.photos[0]}
                     alt={`${puppy.name} - ${puppy.color} Sheepadoodle puppy for sale`}
@@ -216,7 +229,7 @@ export default function PuppiesGallery() {
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
                   <div className="absolute bottom-4 left-4 right-4 opacity-0 group-hover:opacity-100 transition-all duration-500 translate-y-2 group-hover:translate-y-0">
-                    <span className="text-white text-sm font-medium">Click to view details</span>
+                    <span className="text-white text-sm font-medium">Click to view all {puppy.photos.length} photos</span>
                   </div>
                   <div className="absolute top-3 right-3">
                     <span
@@ -227,6 +240,37 @@ export default function PuppiesGallery() {
                       {puppy.status}
                     </span>
                   </div>
+                  {puppy.photos.length > 1 && (
+                    <div className="absolute bottom-3 left-3 bg-black/50 text-white text-xs px-2 py-1 rounded-full backdrop-blur-sm">
+                      +{puppy.photos.length - 1} photos
+                    </div>
+                  )}
+                </div>
+                {/* Thumbnail strip */}
+                <div className="flex gap-1 p-2">
+                  {puppy.photos.slice(0, 4).map((photo, i) => (
+                    <div key={i} className="relative flex-1 aspect-square rounded-lg overflow-hidden">
+                      <Image
+                        src={photo}
+                        alt={`${puppy.name} photo ${i + 1}`}
+                        fill
+                        sizes="80px"
+                        className="object-cover"
+                      />
+                    </div>
+                  ))}
+                  {puppy.photos.length > 4 && (
+                    <div className="relative flex-1 aspect-square rounded-lg overflow-hidden bg-accent/10 flex items-center justify-center">
+                      <Image
+                        src={puppy.photos[4]}
+                        alt={`${puppy.name} photo 5`}
+                        fill
+                        sizes="80px"
+                        className="object-cover opacity-40"
+                      />
+                      <span className="relative z-10 text-accent-dark text-xs font-bold">+{puppy.photos.length - 4}</span>
+                    </div>
+                  )}
                 </div>
                 <div className="p-6">
                   <div className="flex items-center justify-between mb-2">

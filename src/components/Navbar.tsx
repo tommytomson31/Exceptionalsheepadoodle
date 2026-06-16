@@ -33,8 +33,8 @@ export default function Navbar() {
             <ellipse cx="18" cy="22.5" rx="1.5" ry="1" fill="currentColor" className="text-foreground" />
           </svg>
           <span className="text-xl font-bold tracking-tight">
-            <span className="text-gradient">Doodle</span>
-            <span className="text-foreground">Haven</span>
+            <span className="text-gradient">Exceptional</span>
+            <span className="text-foreground">Sheepadoodles</span>
           </span>
         </Link>
 

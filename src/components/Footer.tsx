@@ -8,8 +8,8 @@ export default function Footer() {
           <div className="md:col-span-2">
             <Link href="/" className="inline-flex items-center gap-2 mb-4">
               <span className="text-xl font-bold">
-                <span className="text-accent-light">Doodle</span>
-                <span className="text-white">Haven</span>
+                <span className="text-accent-light">Exceptional</span>
+                <span className="text-white">Sheepadoodles</span>
               </span>
             </Link>
             <p className="text-sm leading-relaxed max-w-md mb-6">
@@ -48,7 +48,7 @@ export default function Footer() {
           </div>
         </div>
         <div className="border-t border-white/10 pt-8 flex flex-col md:flex-row items-center justify-between gap-4 text-xs">
-          <p>&copy; {new Date().getFullYear()} DoodleHaven. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} Exceptional Sheepadoodles. All rights reserved.</p>
           <div className="flex gap-6">
             <Link href="#" className="hover:text-accent-light transition-colors">Privacy Policy</Link>
             <Link href="#" className="hover:text-accent-light transition-colors">Terms of Service</Link>
