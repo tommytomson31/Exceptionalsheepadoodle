@@ -18,7 +18,6 @@ const pastLitterPhotos = [
   "/past-litters/photo_6165583819117891499_y.jpg",
   "/past-litters/photo_6165583819117891500_y.jpg",
   "/past-litters/photo_6165583819117891501_y.jpg",
-  "/past-litters/photo_6165583819117891502_y_2.jpg",
   "/past-litters/photo_6165583819117891503_y_1.jpg",
   "/past-litters/photo_6165583819117891504_y.jpg",
 ];
