@@ -84,7 +84,9 @@ function PuppyModal({ puppy, onClose }: { puppy: Puppy; onClose: () => void }) {
               </span>
             </div>
 
-            <p className="text-accent text-2xl font-bold mb-4">${puppy.price.toLocaleString()}</p>
+            {puppy.status !== "Reserved" && (
+              <p className="text-accent text-2xl font-bold mb-4">${puppy.price.toLocaleString()}</p>
+            )}
 
             <div className="grid grid-cols-2 gap-3 mb-6">
               <div className="bg-cream rounded-xl p-3">
@@ -275,7 +277,9 @@ export default function PuppiesGallery() {
                 <div className="p-6">
                   <div className="flex items-center justify-between mb-2">
                     <h2 className="text-xl font-bold">{puppy.name}</h2>
-                    <span className="text-accent font-bold text-lg">${puppy.price.toLocaleString()}</span>
+                    {puppy.status !== "Reserved" && (
+                      <span className="text-accent font-bold text-lg">${puppy.price.toLocaleString()}</span>
+                    )}
                   </div>
                   <p className="text-sm text-foreground/50 mb-3">
                     {puppy.color} &middot; {puppy.gender} &middot; {puppy.weight.split("(")[0].trim()}

@@ -42,6 +42,8 @@ export default function Navbar() {
         <div className="hidden md:flex items-center gap-8">
           <Link href="/" className="text-sm font-medium hover:text-accent transition-colors">Home</Link>
           <Link href="/puppies" className="text-sm font-medium hover:text-accent transition-colors">Available Puppies</Link>
+          <Link href="/parents" className="text-sm font-medium hover:text-accent transition-colors">Our Parents</Link>
+          <Link href="/past-litters" className="text-sm font-medium hover:text-accent transition-colors">Past Litters</Link>
           <Link href="/about" className="text-sm font-medium hover:text-accent transition-colors">About Us</Link>
           <Link href="/contact" className="text-sm font-medium hover:text-accent transition-colors">Contact</Link>
           <Link
@@ -67,12 +69,14 @@ export default function Navbar() {
       {/* Mobile Menu */}
       <div
         className={`md:hidden absolute top-full left-0 right-0 glass shadow-xl transition-all duration-500 overflow-hidden ${
-          mobileOpen ? "max-h-80 opacity-100" : "max-h-0 opacity-0"
+          mobileOpen ? "max-h-[500px] opacity-100" : "max-h-0 opacity-0"
         }`}
       >
         <div className="p-6 flex flex-col gap-4">
           <Link href="/" onClick={() => setMobileOpen(false)} className="text-base font-medium hover:text-accent transition-colors">Home</Link>
           <Link href="/puppies" onClick={() => setMobileOpen(false)} className="text-base font-medium hover:text-accent transition-colors">Available Puppies</Link>
+          <Link href="/parents" onClick={() => setMobileOpen(false)} className="text-base font-medium hover:text-accent transition-colors">Our Parents</Link>
+          <Link href="/past-litters" onClick={() => setMobileOpen(false)} className="text-base font-medium hover:text-accent transition-colors">Past Litters</Link>
           <Link href="/about" onClick={() => setMobileOpen(false)} className="text-base font-medium hover:text-accent transition-colors">About Us</Link>
           <Link href="/contact" onClick={() => setMobileOpen(false)} className="text-base font-medium hover:text-accent transition-colors">Contact</Link>
           <Link
